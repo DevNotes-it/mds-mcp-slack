@@ -10,9 +10,9 @@ Status legend: `[ ]` todo · `[~]` in progress · `[x]` done
 
 ## Current status (2026-12-13)
 
-- v0.1.0. Root commit `4a866d2` (main). **Commits are LOCAL ONLY — not
-  pushed to origin** (`git@github.com:DevNotes-it/mds-mcp-slack.git`).
-  Push only after explicit user approval.
+- v0.1.0. Pushed to origin `main`: `git@github.com:DevNotes-it/mds-mcp-slack.git`
+  (root commit `4a866d2`, docs handoff `b6a4d25`, plus the docs-sync commit
+  that follows). Further pushes: ask the user first (MDS Harness rule).
 - 52 tests green: `uv run pytest`.
 - All v1 tools implemented + covered (incl. in-process MCP session e2e).
 - Blocked on live verification: needs a real Slack user token from the user
@@ -75,7 +75,7 @@ Status legend: `[ ]` todo · `[~]` in progress · `[x]` done
 
 ### Phase 5 — Polish `[ ]`
 
-- [ ] Push to origin (explicit user approval required).
+- [x] Push to origin (done 2026-12-13, user-approved).
 - [ ] LICENSE file (Apache-2.0 declared in pyproject; no file yet —
       `mds-mcp-teams` has the same gap, keep consistent when fixing).
 - [ ] CI: GitHub Actions (uv sync + pytest on push/PR).

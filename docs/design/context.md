@@ -7,8 +7,8 @@ plus `implementation-plan.md` in this folder before touching code.
 
 - Path: `/home/darek/Projects/ZadiHome/mds-mcp-slack`
 - Remote: `git@github.com:DevNotes-it/mds-mcp-slack.git`, branch `main`.
-- **Commits local-only as of 2026-12-13** (root `4a866d2` + docs handoff).
-  Origin is empty. Push only with explicit user approval.
+- **Pushed as of 2026-12-13** (root `4a866d2` + docs handoff `b6a4d25` +
+  docs-sync commit). Further pushes: ask the user first (MDS Harness rule).
 - Python 3.12 via uv (`.venv/` in repo, `uv.lock` gitignored — matches
   `mds-mcp-teams`).
 - Run/test: `uv run pytest` · `uv run mds-mcp-slack` (needs `MDS_SLACK_TOKEN`)
