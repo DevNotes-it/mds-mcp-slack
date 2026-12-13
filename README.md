@@ -124,6 +124,7 @@ verified; she needs your approval today. KB says rollback procedure is X
 | `MDS_SLACK_WATCH` | all visible | Comma-separated channel ids/names to watch in `slack_whats_new` |
 | `MDS_SLACK_INITIAL_LOOKBACK_HOURS` | `168` | First-run lookback window |
 | `MDS_SLACK_MAX_CHANNELS` | `60` | Max channels scanned per `slack_whats_new` run |
+| `MDS_SLACK_PAGE_SIZE` | `200` | Max messages fetched per channel per `slack_whats_new` run |
 
 ## Known limitations (v1)
 
@@ -135,6 +136,9 @@ verified; she needs your approval today. KB says rollback procedure is X
   retries on `ratelimited` but avoid rapid repeated searches.
 
 ## Development
+
+Design docs for continuing work: [implementation plan](docs/design/implementation-plan.md) ·
+[context & decisions](docs/design/context.md).
 
 ```bash
 uv sync --extra dev     # install with dev deps

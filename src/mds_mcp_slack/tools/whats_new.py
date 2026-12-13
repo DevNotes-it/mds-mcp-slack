@@ -85,7 +85,7 @@ async def run_whats_new(app: App, *, limit: int = 20, dry_run: bool = False, sin
         try:
             history = await app.client.call(
                 "conversations.history",
-                {"channel": ch.id, "oldest": epoch_str(window_start), "limit": 200},
+                {"channel": ch.id, "oldest": epoch_str(window_start), "limit": app.settings.page_size},
             )
         except SlackApiError as exc:
             notes.append(f"#{ch.name or ch.id}: {exc.code}")
